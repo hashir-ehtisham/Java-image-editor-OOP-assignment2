@@ -51,8 +51,6 @@ ImageEditorProject/
   bin/           - Compiled .class files
   testimages/    - Test images for verification
   output/        - Saved processed images
-  tools/         - Test image generator utility
-  tests/         - Automated test input files
   .vscode/       - VS Code configuration
 ```
 
@@ -76,14 +74,3 @@ Then run:
 java -cp "bin;lib\ij.jar" app.Main
 ```
 
-## Generating Test Images
-```
-cd tools
-javac GenerateTestImages.java
-java GenerateTestImages ..\testimages
-```
-
-## Notes
-- The program uses ImageJ to display images in a separate window. Close the ImageJ windows when done.
-- Original image files are never modified. The program works on duplicates.
-- No try-catch is used anywhere. All errors are handled with if-checks and return values.
